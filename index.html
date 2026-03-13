@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Task Manager</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f4f4;
+display:flex;
+justify-content:center;
+margin-top:50px;
+}
+
+.container{
+background:white;
+padding:20px;
+width:400px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+text-align:center;
+}
+
+input,select,button{
+padding:8px;
+margin:5px 0;
+width:100%;
+}
+
+.task{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:8px;
+border-bottom:1px solid #ddd;
+}
+
+.completed{
+text-decoration: line-through;
+color: gray;
+}
+
+.filters button{
+width:32%;
+margin-top:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Task Manager</h2>
+
+<!-- Task Input Section -->
+
+<input type="text" id="taskInput" placeholder="Enter Task Name">
+
+<select id="priority">
+<option value="Low">Low</option>
+<option value="Medium">Medium</option>
+<option value="High">High</option>
+</select>
+
+<button onclick="addTask()">Add Task</button>
+
+
+<!-- Filter Section -->
+
+<div class="filters">
+
+<button onclick="filterTasks('all')">Show All</button>
+<button onclick="filterTasks('completed')">Completed</button>
+<button onclick="filterTasks('pending')">Pending</button>
+
+</div>
+
+<!-- Task List -->
+
+<div id="taskList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
